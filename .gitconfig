@@ -1,0 +1,6 @@
+[user]
+	name = Sara Masuda
+	email = sara-masuda86@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
